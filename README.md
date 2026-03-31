@@ -4,7 +4,7 @@
 
 > **Code Smarter. Learn Faster. Debug Instantly.**
 
-**Test CodeLit Here** : (CodeLit)[https://code-lit-nine.vercel.app/]
+**Learn With CodeLit** : [CodeLit](https://code-lit-nine.vercel.app/)
 
 ---
 
